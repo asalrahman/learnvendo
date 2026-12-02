@@ -1,57 +1,78 @@
 <!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter+Tight:wght@400;500;600&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=block" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--paper:#F1ECE2;--ink:#161513;--accent:#D9481C;--soft:#6F6A61;--line:#161513}
-body{width:3240px;height:1350px;background:var(--paper);color:var(--ink);font-family:'Inter Tight',sans-serif;position:relative;overflow:hidden}
-.grain{position:absolute;inset:0;opacity:.22;mix-blend-mode:multiply;pointer-events:none}
-.p{position:absolute;top:0;width:1080px;height:1350px;padding:120px 120px 0}
+:root{--blue:#2159EB;--org:#FF9235;--navy:#191C3B;--grey:#5A5F7A;--bg:#FFFFFF;--tint:#EEF3FF}
+body{width:3240px;height:1350px;background:var(--bg);font-family:'Plus Jakarta Sans',sans-serif;color:var(--navy);position:relative;overflow:hidden}
+.p{position:absolute;top:0;width:1080px;height:1350px;padding:110px 110px 0}
 .p1{left:0}.p2{left:1080px}.p3{left:2160px}
-.meta{display:flex;justify-content:space-between;font-size:26px;font-weight:500;letter-spacing:.02em;padding-bottom:22px;border-bottom:2px solid var(--line)}
-.serif{font-family:'Fraunces',serif;font-variation-settings:"SOFT" 30}
-h1{font-family:'Fraunces',serif;font-weight:380;font-size:138px;line-height:.98;letter-spacing:-.035em;margin-top:120px;font-variation-settings:"opsz" 144,"SOFT" 20}
-h1 i,h2 i{font-style:italic;font-weight:340;color:var(--accent)}
-.lede{font-size:36px;line-height:1.38;margin-top:56px;max-width:700px;color:#2b2926}
-h2{font-family:'Fraunces',serif;font-weight:380;font-size:96px;line-height:1;letter-spacing:-.03em;margin-top:90px;font-variation-settings:"opsz" 144}
-.list{margin-top:56px}
-.row{display:grid;grid-template-columns:90px 1fr;padding:24px 0;border-top:1.5px solid rgba(22,21,19,.35)}
-.row:last-child{border-bottom:1.5px solid rgba(22,21,19,.35)}
-.n{font-family:'Fraunces',serif;font-style:italic;font-size:34px;color:var(--accent);padding-top:4px}
-.t{font-size:42px;font-weight:600;letter-spacing:-.01em}
-.d{font-size:28px;color:var(--soft);margin-top:6px}
-.trio{margin-top:60px;font-family:'Fraunces',serif;font-size:58px;line-height:1.15;font-weight:350;letter-spacing:-.02em}
-.trio span{display:block}
-.trio span:nth-child(2){padding-left:80px}.trio span:nth-child(3){padding-left:160px;font-style:italic;color:var(--accent)}
-.link{margin-top:70px;display:inline-flex;align-items:center;gap:18px;font-size:34px;font-weight:600;padding-bottom:10px;border-bottom:3px solid var(--ink)}
-.giant{position:absolute;left:-50px;bottom:-260px;font-family:'Fraunces',serif;font-weight:300;font-size:940px;line-height:1;letter-spacing:-.055em;white-space:nowrap;color:var(--ink);font-variation-settings:"opsz" 144,"SOFT" 50}
-.giant i{color:var(--accent);font-weight:300}
-.stamp{position:absolute;width:190px;height:190px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;text-align:center;font-size:20px;font-weight:600;letter-spacing:.18em;line-height:1.5;transform:rotate(-12deg);background:var(--paper)}
+.brand{display:flex;align-items:center;gap:20px}
+.wm{font-family:'Quicksand',sans-serif;font-weight:700;font-size:60px;letter-spacing:-1px;line-height:1}
+.tag{font-size:19px;font-weight:600;text-align:right;margin-top:2px;letter-spacing:.02em}
+.step{display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
+.step b{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;font-size:24px;letter-spacing:0}
+.big{font-size:236px;font-weight:800;letter-spacing:-.055em;line-height:.9;margin-top:30px}
+.big i{font-style:normal;color:var(--org)}
+.head{font-size:58px;font-weight:800;letter-spacing:-.03em;line-height:1.08;margin-top:44px;max-width:840px}
+.head em{font-style:normal;color:var(--blue)}
+.sub{font-size:33px;line-height:1.42;color:var(--grey);font-weight:500;margin-top:30px;max-width:800px}
+.list{margin-top:40px;display:grid;gap:16px}
+.li{display:flex;align-items:center;gap:22px;font-size:36px;font-weight:700}
+.li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--blue)}
+.follow{display:inline-flex;align-items:center;gap:16px;margin-top:48px;padding:22px 40px;border-radius:999px;background:var(--blue);color:#fff;font-size:34px;font-weight:700}
+.follow span{color:var(--org)}
+svg.bg{position:absolute;inset:0}
 </style></head><body>
-<div class="giant">learn<i>vendo</i></div>
+<svg class="bg" width="3240" height="1350" viewBox="0 0 3240 1350">
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="3240" y2="0">
+    <stop offset="0" stop-color="#1D4FD8"/><stop offset=".55" stop-color="#2F66F0"/><stop offset=".8" stop-color="#3F70F2"/><stop offset=".91" stop-color="#E9A98C"/><stop offset="1" stop-color="#FF9235"/></linearGradient></defs>
+  <rect x="0" y="1060" width="3240" height="290" fill="#2159EB"/><path d="M2900 1060 H3240 V1350 H2820 Z" fill="#FF9235"/>
+  <path d="M110 1170 H 3110" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 0" opacity=".55"/>
+  <g font-family="Plus Jakarta Sans" font-weight="700" font-size="34" fill="#fff">
+    <circle cx="110" cy="1170" r="20" fill="#fff"/><circle cx="110" cy="1170" r="36" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
+    <circle cx="1190" cy="1170" r="20" fill="#fff"/><circle cx="1190" cy="1170" r="36" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
+    <circle cx="2270" cy="1170" r="20" fill="#fff"/><circle cx="2270" cy="1170" r="36" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
+    <text x="90" y="1258">Learn.</text><text x="1170" y="1258">Launch.</text><text x="2250" y="1258">Lead.</text>
+  </g>
+  <path d="M3070 1140 l36 30 l-36 30" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+<template id="mark"><svg width="84" height="84" viewBox="0 0 100 100">
+  <path d="M22 0 H40 A8 8 0 0 1 48 8 V20 A28 28 0 0 1 20 48 H8 A8 8 0 0 1 0 40 V22 A22 22 0 0 1 22 0Z" fill="#2159EB"/>
+  <path d="M78 0 H60 A8 8 0 0 0 52 8 V20 A28 28 0 0 0 80 48 H92 A8 8 0 0 0 100 40 V22 A22 22 0 0 0 78 0Z" fill="#FF9235"/>
+  <path d="M22 100 H40 A8 8 0 0 0 48 92 V80 A28 28 0 0 0 20 52 H8 A8 8 0 0 0 0 60 V78 A22 22 0 0 0 22 100Z" fill="#2159EB"/>
+  <path d="M78 100 H60 A8 8 0 0 1 52 92 V80 A28 28 0 0 1 80 52 H92 A8 8 0 0 1 100 60 V78 A22 22 0 0 1 78 100Z" fill="#2159EB"/>
+</svg></template>
 
 <section class="p p1">
-  <div class="meta"><span>Learnvendo — E-commerce Academy</span><span>01 / 03</span></div>
-  <h1>We teach people<br>to <i>sell online.</i></h1>
-  <p class="lede">A practical e-commerce academy for beginners who want to build a real online business.</p>
+  <div class="brand"><span class="m"></span><div><div class="wm">learnvento</div><div class="tag">Learn. | Launch. | Lead.</div></div></div>
+  <div class="step" style="margin-top:96px"><b>1</b>Who we are</div>
+  <div class="big">Learn<i>.</i></div>
+  <div class="head">An e-commerce academy for <em>aspiring entrepreneurs.</em></div>
+  <p class="sub">Practical skills to build and launch your own online business — not just theory.</p>
 </section>
 
 <section class="p p2">
-  <div class="meta"><span>What you'll learn</span><span>02 / 03</span></div>
-  <h2>From first idea<br>to <i>first order.</i></h2>
+  <div class="step" style="margin-top:180px"><b>2</b>What we deliver</div>
+  <div class="big">Launch<i>.</i></div>
+  <div class="head">Start selling online <em>with a plan.</em></div>
   <div class="list">
-    <div class="row"><div class="n">i.</div><div><div class="t">Product research</div><div class="d">Finding what people actually buy</div></div></div>
-    <div class="row"><div class="n">ii.</div><div><div class="t">Listings that sell</div><div class="d">Photos, titles, pricing</div></div></div>
-    <div class="row"><div class="n">iii.</div><div><div class="t">Ads &amp; growth</div><div class="d">Getting your first customers</div></div></div>
+    <div class="li">Product &amp; market research</div>
+    <div class="li">Costing, pricing &amp; profit</div>
+    <div class="li">Selling on Amazon</div>
+    <div class="li">Ads, growth &amp; scaling</div>
   </div>
 </section>
 
 <section class="p p3">
-  <div class="meta"><span>Built for doers</span><span>03 / 03</span></div>
-  <div class="trio" style="margin-top:120px"><span>Real stores.</span><span>Real products.</span><span>Real sales.</span></div>
-  <p class="lede" style="margin-top:56px;max-width:820px">Learn step by step, with people who've done it.</p>
-  <div class="link">Start learning — link in bio <span class="serif">↗</span></div>
+  <div class="step" style="margin-top:180px"><b style="background:var(--org)">3</b>Where you go next</div>
+  <div class="big">Lead<i>.</i></div>
+  <div class="head">From learning to <em>real business opportunities.</em></div>
+  <p class="sub">Build a business, not an assumption.</p>
+  <div class="follow">Follow <span>@learnvento</span></div>
 </section>
-
-
-<svg class="grain" width="3240" height="1350"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+<script>
+document.querySelectorAll('.m').forEach(e=>e.innerHTML=document.getElementById('mark').innerHTML);
+document.querySelector('.p1').insertAdjacentHTML('afterbegin','');
+</script>
 </body></html>
