@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#0B3B3C;--org:#FF6B1A;--cream:#FFF6EA;--mint:#CDEEE1;--muted:#4C6B6A}
+body{width:3240px;height:1350px;background:var(--cream);font-family:'Inter Display','Inter',sans-serif;color:var(--ink);position:relative;overflow:hidden}
+svg.bg{position:absolute;inset:0}
+.p{position:absolute;top:0;width:1080px;height:1350px;padding:150px 110px 120px}
+.p1{left:0}.p2{left:1080px}.p3{left:2160px}
+.logo{display:flex;align-items:center;gap:18px;font-weight:900;font-size:46px;letter-spacing:-1px}
+.mark{width:70px;height:70px;border-radius:20px;background:var(--ink);display:grid;place-items:center;color:var(--cream);font-size:44px;font-weight:900}
+.mark b{color:var(--org)}
+.pill{display:inline-block;margin-top:64px;padding:14px 28px;border-radius:999px;background:var(--org);color:#fff;font-weight:700;font-size:30px;letter-spacing:3px}
+h1{font-size:150px;line-height:.95;font-weight:900;letter-spacing:-6px;margin-top:40px}
+h1 em{font-style:normal;color:var(--org)}
+.sub{font-size:40px;line-height:1.3;color:var(--muted);font-weight:500;margin-top:44px;max-width:780px}
+h2{font-size:92px;line-height:1;font-weight:900;letter-spacing:-3px}
+h2 em{font-style:normal;color:var(--org)}
+.kicker{font-weight:700;font-size:30px;letter-spacing:4px;color:var(--org);margin-bottom:26px}
+ol{list-style:none;margin-top:56px;display:flex;flex-direction:column;gap:22px}
+li{display:flex;align-items:center;gap:28px;background:#fff;border-radius:28px;padding:24px 30px;font-size:42px;font-weight:700;box-shadow:0 6px 0 rgba(11,59,60,.08)}
+li span{flex:none;width:68px;height:68px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font-size:32px;font-weight:800}
+.p3 h2{font-size:118px;letter-spacing:-5px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:16px;margin-top:50px}
+.chip{padding:16px 28px;border-radius:999px;border:3px solid var(--ink);font-size:32px;font-weight:700}
+.cta{margin-top:70px;background:var(--ink);color:var(--cream);border-radius:36px;padding:40px 44px}
+.cta .big{font-size:64px;font-weight:900;letter-spacing:-1.5px}
+.cta .big em{font-style:normal;color:var(--org)}
+.cta .small{font-size:34px;margin-top:10px;opacity:.85;font-weight:500}
+.swipe{position:absolute;bottom:250px;font-size:30px;font-weight:700;letter-spacing:3px;color:var(--muted)}
+</style></head><body>
+<svg class="bg" width="3240" height="1350" viewBox="0 0 3240 1350">
+  <!-- big mint wave running across all three panels -->
+  <path d="M-50 1120 C 500 960, 800 1300, 1300 1180 S 2100 900, 2600 1100 S 3150 1260, 3300 1150 L3300 1400 L-50 1400Z" fill="#CDEEE1"/>
+  <path d="M-50 1230 C 600 1120, 900 1380, 1500 1270 S 2400 1100, 3300 1260 L3300 1400 L-50 1400Z" fill="#0B3B3C"/>
+  <!-- dashed delivery route across seams -->
+  <path id="route" d="M870 300 C 1000 220, 1080 160, 1120 120" fill="none"/>
+  <path d="M760 1080 C 980 980, 1020 820, 1180 760 S 1050 520, 1060 380" fill="none" stroke="#FF6B1A" stroke-width="8" stroke-dasharray="4 26" stroke-linecap="round" opacity="0"/>
+  <path d="M640 1150 C 900 1060, 1150 1120, 1250 1000 M1990 1010 C 2040 1090, 2110 1120, 2180 1120" fill="none" stroke="#FF6B1A" stroke-width="9" stroke-dasharray="2 28" stroke-linecap="round"/>
+  <!-- shopping bag (panel 1 bottom right) -->
+  <g transform="translate(560 1040)">
+    <rect x="0" y="20" width="90" height="100" rx="14" fill="#FF6B1A"/>
+    <path d="M22 26 v-12 a23 23 0 0 1 46 0 v12" fill="none" stroke="#0B3B3C" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- delivery box crossing seam 2/3 -->
+  <g transform="translate(2195 1070) rotate(-8)">
+    <rect x="0" y="0" width="120" height="96" rx="12" fill="#E9B872" stroke="#0B3B3C" stroke-width="6"/>
+    <path d="M0 30 H120 M60 0 V30" stroke="#0B3B3C" stroke-width="6"/>
+  </g>
+  <!-- orange circle bridging seam 1/2 -->
+  <circle cx="1080" cy="150" r="70" fill="none" stroke="#FF6B1A" stroke-width="10"/>
+  
+</svg>
+
+<section class="p p1">
+  <div class="logo"><div class="mark"><span>L<b>.</b></span></div>Learnvendo</div>
+  <div class="pill">E-COMMERCE ACADEMY</div>
+  <h1>Learn to<br>sell <em>online.</em></h1>
+  <p class="sub">We teach you how to start, run and grow your own online business — step by step.</p>
+  <div class="swipe">WHO WE ARE →</div>
+</section>
+
+<section class="p p2">
+  <div class="kicker">WHAT WE DELIVER</div>
+  <h2>From zero to<br>your <em>first sale.</em></h2>
+  <ol>
+    <li><span>1</span>Find products that sell</li>
+    <li><span>2</span>Create listings that convert</li>
+    <li><span>3</span>Run ads that bring orders</li>
+    <li><span>4</span>Ship, manage &amp; scale</li>
+  </ol>
+  <div class="swipe">JOIN US →</div>
+</section>
+
+<section class="p p3">
+  <div class="kicker">START TODAY</div>
+  <h2>Your online<br>store starts<br><em>here.</em></h2>
+  <div class="chips"><div class="chip">Live classes</div><div class="chip">Mentor support</div><div class="chip">Beginner friendly</div></div>
+  <div class="cta"><div class="big">DM “<em>START</em>”</div><div class="small">or tap the link in bio to join</div></div>
+</section>
+</body></html>
