@@ -1,42 +1,23 @@
 <!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Quicksand:wght@700&family=Open+Sans:wght@600&display=block" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--blue:#2159EB;--org:#FF9235;--navy:#191C3B;--grey:#5A5F7A;--bg:#FFFFFF;--tint:#EEF3FF}
-body{width:3240px;height:1350px;background:var(--bg);font-family:'Plus Jakarta Sans',sans-serif;color:var(--navy);position:relative;overflow:hidden}
+:root{--blue:#2159EB;--org:#FF9235;--navy:#191C3B}
+body{width:3240px;height:1350px;background:#fff;font-family:Montserrat,sans-serif;color:var(--navy);position:relative;overflow:hidden}
+.photo{position:absolute;left:0;width:3240px;top:0;height:1350px}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,#fff 0,#fff 20%,rgba(255,255,255,.7) 30%,rgba(255,255,255,0) 37%)}
+.glow{position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(90deg,rgba(33,89,235,.55),rgba(33,89,235,0) 30%,rgba(33,89,235,0) 70%,rgba(255,146,53,.6));mask:linear-gradient(0deg,#000,transparent);-webkit-mask:linear-gradient(0deg,#000,transparent)}
 .p{position:absolute;top:0;width:1080px;height:1350px;padding:110px 110px 0}
-.p1{left:0}.p2{left:1080px}.p3{left:2160px}
+.p1{left:0}.p2{left:1080px}.p3{left:2160px;padding-left:80px}
 .brand{display:flex;align-items:center;gap:20px}
-.wm{font-family:'Quicksand',sans-serif;font-weight:700;font-size:60px;letter-spacing:-1px;line-height:1}
-.tag{font-size:19px;font-weight:600;text-align:right;margin-top:2px;letter-spacing:.02em}
-.step{display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
-.step b{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;font-size:24px;letter-spacing:0}
-.big{font-size:248px;font-weight:800;letter-spacing:-.055em;line-height:.9;margin-top:30px}
+.wm{font-family:Quicksand;font-weight:700;font-size:60px;letter-spacing:-1px;line-height:1}
+.tag{font-family:'Open Sans';font-size:19px;font-weight:600;text-align:right;margin-top:2px}
+.big{font-size:140px;font-weight:900;letter-spacing:-.045em;line-height:1;margin-top:TOPpx}
 .big i{font-style:normal;color:var(--org)}
-.head{font-size:66px;font-weight:800;letter-spacing:-.03em;line-height:1.08;margin-top:44px;max-width:840px}
-.head em{font-style:normal;color:var(--blue)}
-.sub{font-size:33px;line-height:1.42;color:var(--grey);font-weight:500;margin-top:30px;max-width:800px}
-.list{margin-top:40px;display:grid;gap:16px}
-.li{display:flex;align-items:center;gap:22px;font-size:36px;font-weight:700}
-.li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--blue)}
-.follow{display:inline-flex;align-items:center;gap:16px;margin-top:48px;padding:22px 40px;border-radius:999px;background:var(--blue);color:#fff;font-size:34px;font-weight:700}
-.follow span{color:var(--org)}
-.slogan{margin-top:56px;font-size:44px;font-weight:800;letter-spacing:-.02em;color:var(--blue)}.slogan span{color:var(--org)}
-svg.bg{position:absolute;inset:0}
+.line{font-size:46px;font-weight:800;letter-spacing:-.025em;line-height:1.12;margin-top:22px}
+.line em{font-style:normal;color:var(--blue)}
 </style></head><body>
-<svg class="bg" width="3240" height="1350" viewBox="0 0 3240 1350">
-  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="3240" y2="0">
-    <stop offset="0" stop-color="#1D4FD8"/><stop offset=".55" stop-color="#2F66F0"/><stop offset=".8" stop-color="#3F70F2"/><stop offset=".91" stop-color="#E9A98C"/><stop offset="1" stop-color="#FF9235"/></linearGradient></defs>
-  <rect x="0" y="1060" width="3240" height="290" fill="#2159EB"/><path d="M2900 1060 H3240 V1350 H2820 Z" fill="#FF9235"/>
-  <path d="M110 1170 H 3110" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 0" opacity=".55"/>
-  <g font-family="Plus Jakarta Sans" font-weight="700" font-size="34" fill="#fff">
-    <circle cx="110" cy="1170" r="20" fill="#fff"/><circle cx="110" cy="1170" r="36" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
-    <circle cx="1190" cy="1170" r="20" fill="#fff"/><circle cx="1190" cy="1170" r="36" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
-    <circle cx="2270" cy="1170" r="20" fill="#fff"/><circle cx="2270" cy="1170" r="36" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
-    <text x="90" y="1258">Learn.</text><text x="1170" y="1258">Launch.</text><text x="2250" y="1258">Lead.</text>
-  </g>
-  <path d="M3070 1140 l36 30 l-36 30" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<img class="photo" src="assets/background-photo.png">
 
 <template id="mark"><svg width="84" height="84" viewBox="0 0 100 100">
   <path d="M22 0 H40 A8 8 0 0 1 48 8 V20 A28 28 0 0 1 20 48 H8 A8 8 0 0 1 0 40 V22 A22 22 0 0 1 22 0Z" fill="#2159EB"/>
@@ -44,24 +25,18 @@ svg.bg{position:absolute;inset:0}
   <path d="M22 100 H40 A8 8 0 0 0 48 92 V80 A28 28 0 0 0 20 52 H8 A8 8 0 0 0 0 60 V78 A22 22 0 0 0 22 100Z" fill="#2159EB"/>
   <path d="M78 100 H60 A8 8 0 0 1 52 92 V80 A28 28 0 0 1 80 52 H92 A8 8 0 0 1 100 60 V78 A22 22 0 0 1 78 100Z" fill="#2159EB"/>
 </svg></template>
-
 <section class="p p1">
   <div class="brand"><span class="m"></span><div><div class="wm">learnvento</div><div class="tag">Learn. | Launch. | Lead.</div></div></div>
-  <div class="big" style="margin-top:250px">Learn<i>.</i></div>
-  <div class="head">Every successful business<br>starts with <em>the right skills.</em></div>
+  <div class="big" style="margin-top:40px">Learn<i>.</i></div>
+  <div class="line">Every successful business<br>starts with <em>the right skills.</em></div>
 </section>
-
 <section class="p p2">
-  <div class="big" style="margin-top:342px">Launch<i>.</i></div>
-  <div class="head">Turn what you learn<br>into <em>a business that sells.</em></div>
+  <div class="big" style="margin-top:130px">Launch<i>.</i></div>
+  <div class="line">Turn what you learn<br>into <em>a business<br>that sells.</em></div>
 </section>
-
 <section class="p p3">
-  <div class="big" style="margin-top:342px">Lead<i>.</i></div>
-  <div class="head">Grow from a beginner<br>to <em>a business owner.</em></div>
+  <div class="big" style="margin-top:130px">Lead<i>.</i></div>
+  <div class="line">Grow from<br>a beginner<br>to <em>a business<br>owner.</em></div>
 </section>
-<script>
-document.querySelectorAll('.m').forEach(e=>e.innerHTML=document.getElementById('mark').innerHTML);
-document.querySelector('.p1').insertAdjacentHTML('afterbegin','');
-</script>
+<script>document.querySelectorAll('.m').forEach(e=>e.innerHTML=document.getElementById('mark').innerHTML)</script>
 </body></html>
